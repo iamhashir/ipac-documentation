@@ -1,18 +1,17 @@
-# AI authorship policy
+# Documentation policy
 
-This repository treats documentation prose as human-owned content.
+Documentation is human-owned. Follow [README.md](README.md).
 
-## Required behavior for AI assistants
+## AI approval
 
-- Do not write, rewrite, expand, polish, or fill in documentation prose on your own.
-- Before adding or changing documentation wording, show the user what is wrong or missing and ask for explicit permission to draft replacement text.
-- A request to audit, review, fact-check, clean up, or remove "AI slop" is not permission to invent replacement prose.
-- When removing low-quality generated prose, prefer identifying or deleting the problematic text. Do not replace it with newly generated prose unless the user explicitly approves that writing.
-- You may inspect repositories, compare claims with source code or the live system, identify contradictions, flag unsupported statements, and recommend what needs attention without asking first.
-- Do not infer facts to make a page sound complete. If a claim cannot be verified, leave it unresolved and follow the repository's open-question process.
+- Show what is wrong or missing and obtain explicit permission before drafting or editing prose. Approval is limited to the requested scope.
+- Audits, reviews and cleanup requests are not permission to write. Inspect, verify, flag issues and recommend changes freely.
+- Prefer deleting poor content to rewriting it. Ask before adding replacement text.
 
-## Approval boundary
+## Writing standards
 
-Explicit approval to write applies only to the scope the user approved. Do not treat approval for one paragraph, page, or task as blanket permission to generate documentation elsewhere.
-
-When in doubt: stop before writing prose and ask.
+- No AI slop: use concise, human language without buzzwords, filler or repetition.
+- Explain actual implementation, data flow and technical decisions. Distinguish implemented, planned and unresolved work.
+- Verify claims against source code, Supabase or cited documentation. Include verification status, date and sources; record uncertainties in open questions.
+- Avoid duplicate content. Use diagrams and tables when clearer than prose.
+- Never include secrets.
